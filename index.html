@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en" style="scroll-behavior: smooth;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Kim Junyeong | Systems Engineer</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="layout-wrapper">
+        
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <span class="circle-btn red"></span>
+                <span class="circle-btn yellow"></span>
+                <span class="circle-btn green"></span>
+            </div>
+            
+            <div class="menu-group">
+                <div class="group-title">EXPLORER</div>
+                <ul class="menu-list">
+                    <li><a href="#about" class="menu-link"><i class="fa-regular fa-user"></i> about_me.md</a></li>
+                    <li><a href="#renux" class="menu-link"><i class="fa-solid fa-terminal"></i> Renux.c</a></li>
+                    <li><a href="#projects" class="menu-link"><i class="fa-solid fa-folder-tree"></i> projects/</a></li>
+                    <li><a href="#technical" class="menu-link"><i class="fa-solid fa-microchip"></i> technical/</a></li>
+                    <li><a href="#activities" class="menu-link"><i class="fa-solid fa-network-wired"></i> activities/</a></li>
+                    <li><a href="#commits" class="menu-link"><i class="fa-solid fa-code-branch"></i> git_history</a></li>
+                </ul>
+            </div>
+
+            <div class="menu-group">
+                <div class="group-title">FUTURE_DEV (Todo)</div>
+                <ul class="menu-list future-list">
+                    <li><span class="menu-link disabled"><i class="fa-solid fa-lock"></i> guestbook.db</span></li>
+                    <li><span class="menu-link disabled"><i class="fa-solid fa-lock"></i> tech_blog/</span></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-footer">
+                <button class="lang-switch-btn" onclick="toggleLanguage()">
+                    <i class="fa-solid fa-globe"></i> <span id="lang-text">Switch to KOR</span>
+                </button>
+                <div class="status-indicator" style="margin-top: 15px;">
+                    <span class="status-dot pulse"></span> Online
+                </div>
+                <div class="server-ip">192.168.45.57</div>
+            </div>
+        </nav>
+
+        <main class="main-content">
+            <div class="container">
+                
+                <header>
+                    <div class="profile-section">
+                        <img src="placeholder-profile.jpg" alt="Kim Junyeong" class="profile-img">
+                        <div class="profile-info">
+                            <div class="terminal-badge">root@junyeong-server:~# ./whoami</div>
+                            <h1>김준영 <span class="en-name">(Junyeong Kim)</span></h1>
+                            <p class="subtitle">
+                                <span class="lang-en">Systems Engineer & Open Source Contributor</span>
+                                <span class="lang-ko">시스템 엔지니어 & 오픈소스 기여자</span>
+                            </p>
+                            <div class="contact-info">
+                                <a href="mailto:junyeonggim5@gmail.com" class="email-link">📧 junyeonggim5@gmail.com</a>
+                                <span class="separator">|</span>
+                                <a href="https://github.com/junyeong0619" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </header>
+
+                <section id="about" class="section card-square">
+                    <h2>01. System Identity (About Me)</h2>
+                    <div class="content-block">
+                        <p class="lang-en">
+                            Versatile developer proficient in <span class="highlight">C/C++</span>, <span class="highlight">Rust</span>, and <span class="highlight">Python</span>. I specialize in optimizing low-level systems and designing robust architectures.
+                        </p>
+                        <p class="lang-ko">
+                            <span class="highlight">C/C++</span>, <span class="highlight">Rust</span>, <span class="highlight">Python</span>에 능숙한 다재다능한 개발자입니다. 로우레벨 시스템 최적화와 견고한 아키텍처 설계를 전문으로 합니다.
+                        </p>
+                        
+                        <p class="lang-en" style="margin-top: 10px;">
+                            My focus is on visualizing software internals through tracing and contributing to open-source ecosystem (e.g., <strong>uftrace</strong>, <strong>stumpless</strong>). Currently putting my efforts into <strong>VectorWave</strong> and <strong>Renux</strong>.
+                        </p>
+                        <p class="lang-ko" style="margin-top: 10px;">
+                            트레이싱을 통한 소프트웨어 내부 동작 시각화와 오픈소스 생태계 기여(<strong>uftrace</strong>, <strong>stumpless</strong>)에 주력하고 있습니다. 현재 <strong>VectorWave</strong>와 <strong>Renux</strong> 개발에 집중하고 있습니다.
+                        </p>
+                    </div>
+                </section>
+
+                <section id="projects" class="section">
+                    <h2>02. Active Processes (Projects)</h2>
+                    
+                    <div class="project-item card-square" id="renux">
+                        <div class="project-header">
+                            <h3>
+                                🖥️ <a href="https://github.com/junyeong0619/Renux">Renux</a>
+                                <span class="status-dot pulse" title="Active"></span>
+                            </h3>
+                            <div class="header-links">
+                                <div class="tags">
+                                    <span class="tag">C</span><span class="tag">Socket</span><span class="tag">System Programming</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="project-desc lang-en">
+                            A remote Linux management tool built with C. Features a custom TUI (Ncurses) and high-performance event handling (kqueue/epoll).
+                        </p>
+                        <p class="project-desc lang-ko">
+                            C언어로 개발된 원격 리눅스 관리 도구입니다. 커스텀 TUI(Ncurses) 인터페이스와 kqueue/epoll 기반의 고성능 이벤트 처리를 지원합니다.
+                        </p>
+                        <div class="system-diagram">
+                            <div class="diagram-box square">Client (TUI)</div>
+                            <div class="diagram-arrow">↔</div>
+                            <div class="diagram-box circle agent pulse-slow">Socket Stream</div>
+                            <div class="diagram-arrow">↔</div>
+                            <div class="diagram-box square">Server (Multi-thread)</div>
+                            <div class="diagram-arrow">→</div>
+                            <div class="diagram-box db">Linux Kernel</div>
+                        </div>
+                    </div>
+
+                    <div class="project-item card-square">
+                        <div class="project-header">
+                            <h3>
+                                🌊 <a href="https://github.com/republicofgamja/vtm">VectorWave</a>
+                                <span class="status-dot pulse" title="Active"></span>
+                            </h3>
+                            <div class="header-links">
+                                <a href="https://codewiki.google/github.com/cozymori/vectorwave" target="_blank" class="wiki-link">
+                                    📖 Wiki
+                                </a>
+                                <div class="tags">
+                                    <span class="tag">Python</span><span class="tag">Rust</span><span class="tag">LLM Agent</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="project-desc lang-en">An open-source framework designed to bridge the gap between runtime execution and vector databases.</p>
+                        <p class="project-desc lang-ko">런타임 실행 데이터와 벡터 데이터베이스를 연결하기 위해 설계된 오픈소스 프레임워크입니다.</p>
+
+                        <div class="system-diagram">
+                            <div class="diagram-box square">Runtime</div>
+                            <div class="diagram-arrow">→</div>
+                            <div class="diagram-box circle agent pulse-slow">Tracer</div>
+                            <div class="diagram-arrow">→</div>
+                            <div class="diagram-box square db">Vector DB</div>
+                            <div class="diagram-arrow">←</div>
+                            <div class="diagram-box circle agent pulse-slow">LLM (Healer)</div>
+                        </div>
+                    </div>
+
+                    <div class="project-item card-square">
+                        <div class="project-header">
+                            <h3>🏄‍♂️ <a href="#">VectorSurfer</a></h3>
+                            <div class="tags">
+                                <span class="tag">Dashboard</span><span class="tag">Visualization</span>
+                            </div>
+                        </div>
+                        <p class="project-desc lang-en">
+                            The visual dashboard companion for the VectorWave ecosystem. Provides real-time monitoring of function traces and token usage.
+                        </p>
+                        <p class="project-desc lang-ko">
+                            VectorWave 생태계를 위한 시각화 대시보드입니다. 함수 실행 추적 및 토큰 사용량을 실시간으로 모니터링합니다.
+                        </p>
+                    </div>
+
+                    <div class="project-item card-square">
+                        <div class="project-header">
+                            <h3>
+                                ✅ <a href="#">VectorCheck</a>
+                                <span class="status-dot" style="background-color: var(--keyword);" title="Ready"></span>
+                            </h3>
+                            <div class="tags">
+                                <span class="tag">Rust</span><span class="tag">CLI</span><span class="tag">Testing</span>
+                            </div>
+                        </div>
+                        <p class="project-desc lang-en">
+                            A robust CLI tool for system validation. Allows users to interact with VectorWave directly from the terminal to verify installations.
+                        </p>
+                        <p class="project-desc lang-ko">
+                            시스템 무결성 검증을 위한 강력한 CLI 도구입니다. 터미널에서 VectorWave 설치 상태를 확인하고 벡터 연산을 테스트합니다.
+                        </p>
+                    </div>
+
+                </section>
+
+                <section id="technical" class="section">
+                    <h2>03. Technical Highlights (Code & Logic)</h2>
+                    
+                    <div class="card-square" style="margin-bottom: 30px;">
+                        <h3 style="border-bottom: 1px solid var(--border); padding-bottom: 10px;">
+                            ① Cross-Platform Event Loop (Renux)
+                        </h3>
+                        <div class="content-block">
+                            <p class="lang-en">
+                                Implemented a unified event loop supporting both Linux (<code>epoll</code>) and macOS (<code>kqueue</code>) using preprocessor directives for maximum portability.
+                            </p>
+                            <p class="lang-ko">
+                                전처리기를 사용하여 리눅스(<code>epoll</code>)와 macOS(<code>kqueue</code>)를 모두 지원하는 통합 이벤트 루프를 구현하여 이식성을 극대화했습니다.
+                            </p>
+                        </div>
+                        <div class="code-window">
+                            <div class="code-header"><span class="file-name">server.c</span><span class="file-lang">C</span></div>
+                            <pre class="code-content"><code><span class="c-preprocessor">#ifdef</span> __APPLE__
+    <span class="c-keyword">int</span> kq = <span class="c-func">kqueue</span>(); <span class="c-comment">// macOS Event Queue</span>
+<span class="c-preprocessor">#elif</span> __linux__
+    <span class="c-keyword">int</span> epoll_fd = <span class="c-func">epoll_create1</span>(0); <span class="c-comment">// Linux Epoll</span>
+    <span class="c-keyword">struct</span> epoll_event event, events[MAX_EVENTS];
+<span class="c-preprocessor">#endif</span></code></pre>
+                        </div>
+                    </div>
+
+                    <div class="card-square" style="margin-bottom: 30px;">
+                        <h3 style="border-bottom: 1px solid var(--border); padding-bottom: 10px;">
+                            ② Performance Optimization via Rust (VectorWave)
+                        </h3>
+                        <div class="content-block">
+                            <p class="lang-en">
+                                Ported critical log vectorization modules from Python to <strong>Rust</strong> using <code>PyO3</code>. This reduced processing time for high-dimensional embedding tasks by avoiding the GIL.
+                            </p>
+                            <p class="lang-ko">
+                                핵심 로그 벡터화 모듈을 <code>PyO3</code>를 사용하여 Python에서 <strong>Rust</strong>로 포팅했습니다. GIL(Global Interpreter Lock)을 우회하여 고차원 임베딩 작업의 처리 속도를 비약적으로 향상시켰습니다.
+                            </p>
+                        </div>
+                        <div class="code-window">
+                            <div class="code-header"><span class="file-name">vectorizer.rs</span><span class="file-lang">Rust</span></div>
+                            <pre class="code-content"><code><span class="c-keyword">use</span> pyo3::prelude::*;
+
+<span class="c-preprocessor">#[pyfunction]</span>
+<span class="c-keyword">fn</span> <span class="c-func">process_logs_parallel</span>(logs: Vec&lt;String&gt;) -> PyResult&lt;Vec&lt;f32&gt;&gt; {
+    <span class="c-comment">// Zero-cost abstraction for parallel processing</span>
+    logs.par_iter()
+        .map(|log| model.encode(log))
+        .collect()
+}</code></pre>
+                        </div>
+                    </div>
+
+                    <div class="card-square">
+                        <h3 style="border-bottom: 1px solid var(--border); padding-bottom: 10px;">
+                            ③ Self-Healing Architecture (VectorWave)
+                        </h3>
+                        <div class="content-block">
+                            <p class="lang-en">
+                                <strong>Core Logic:</strong> When a runtime exception occurs, the <code>Tracer</code> captures the stack trace and queries the <code>Vector DB</code> for similar historical errors. The <code>LLM Agent</code> then synthesizes a fix, which is validated by the <code>Replayer</code> before application.
+                            </p>
+                            <p class="lang-ko">
+                                <strong>핵심 로직:</strong> 런타임 예외 발생 시, <code>Tracer</code>가 스택 트레이스를 캡처하고 <code>Vector DB</code>에서 유사한 과거 에러를 조회합니다. 이후 <code>LLM Agent</code>가 해결책을 생성하며, 이는 <code>Replayer</code>에 의해 검증된 후 적용됩니다.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="activities" class="section">
+                    <h2>04. External Interface (Activities)</h2>
+                    <div class="grid-container">
+                        <div class="card card-square activity-card">
+                            <div class="project-header">
+                                <h3>☁️ Gureumthon Univ</h3>
+                                <span class="terminal-badge">Participant</span>
+                            </div>
+                            <p class="lang-en">University IT Community & Hackathon.<br>Collaborated with designers to build MVP.</p>
+                            <p class="lang-ko">대학 연합 IT 커뮤니티 및 해커톤.<br>디자이너와 협업하여 MVP 서비스 구축.</p>
+                        </div>
+                        <div class="card card-square activity-card">
+                            <div class="project-header">
+                                <h3>📖 OSS Contribution Academy</h3>
+                                <span class="terminal-badge">Mentee</span>
+                            </div>
+                            <p class="lang-en">Intensive mentoring program.<br>Learned contribution workflow & analysis.</p>
+                            <p class="lang-ko">오픈소스 컨트리뷰션 집중 멘토링.<br>기여 워크플로우 학습 및 코드 분석.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="commits" class="section">
+                    <h2>05. Contribution commits</h2>
+                    <div class="grid-container">
+                        
+                        <div class="card card-square pr-card">
+                            <div class="project-header" style="margin-bottom: 10px;">
+                                <h3>⭐ <a href="https://github.com/goatshriek/stumpless">stumpless</a></h3>
+                                <div class="tags" style="margin-left: auto;">
+                                    <span class="tag">C</span><span class="tag">Embedded</span><span class="tag">Logging</span>
+                                </div>
+                            </div>
+                            
+                            <p class="lang-en" style="font-size: 0.9em; margin-bottom: 15px; color: #7aa2f7;">
+                                C logging library targeted for embedded systems. Implemented new struct handling features.
+                            </p>
+                            <p class="lang-ko" style="font-size: 0.9em; margin-bottom: 15px; color: #7aa2f7;">
+                                임베디드 시스템을 위한 C 로깅 라이브러리. 구조체 데이터 처리 기능 구현 및 문서화 기여.
+                            </p>
+
+                            <ul class="pr-list">
+                                <li>
+                                    <div>
+                                        <span class="pr-type feat">Feat</span>
+                                        <span class="lang-en">Developed <code>struct to_string</code> feature.</span>
+                                        <span class="lang-ko"><code>struct to_string</code> 변환 기능 개발.</span>
+                                    </div>
+                                    <a href="https://github.com/goatshriek/stumpless/pull/501" class="pr-link">PR #501</a>
+                                </li>
+                                <li>
+                                    <div>
+                                        <span class="pr-type docs">Docs</span>
+                                        <span class="lang-en">Korean translation of docs.</span>
+                                        <span class="lang-ko">공식 문서 한국어 번역 기여.</span>
+                                    </div>
+                                    <a href="https://github.com/goatshriek/stumpless/pull/502" class="pr-link">PR #502</a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="card card-square pr-card">
+                            <div class="project-header" style="margin-bottom: 10px;">
+                                <h3>⭐ <a href="https://github.com/namhyung/uftrace">uftrace</a></h3>
+                                <div class="tags" style="margin-left: auto;">
+                                    <span class="tag">Kernel</span><span class="tag">C</span><span class="tag">TUI</span>
+                                </div>
+                            </div>
+                            <p class="lang-en" style="font-size: 0.9em; margin-bottom: 15px; color: #7aa2f7;">
+                                Function graph tracer for C/C++/Rust. Contributed to TUI features and internal logic.
+                            </p>
+                            <p class="lang-ko" style="font-size: 0.9em; margin-bottom: 15px; color: #7aa2f7;">
+                                C/C++/Rust용 함수 그래프 트레이서. TUI 기능 개선 및 내부 로직 기여.
+                            </p>
+                            
+                            <ul class="pr-list">
+                                <li>
+                                    <div>
+                                        <span class="pr-type feat">Feat</span> 
+                                        <span class="lang-en">Added graph fields (avg/min/max) to TUI.</span>
+                                        <span class="lang-ko">TUI/CMD에 그래프 필드(평균/최소/최대) 추가.</span>
+                                    </div>
+                                    <a href="https://github.com/namhyung/uftrace/pull/1999" class="pr-link">PR #1999</a>
+                                </li>
+                                <li>
+                                    <div>
+                                        <span class="pr-type test">Test</span> 
+                                        <span class="lang-en">Improved test stability (filter option).</span>
+                                        <span class="lang-ko">테스트 안정성 개선 (필터 옵션 적용).</span>
+                                    </div>
+                                    <a href="https://github.com/namhyung/uftrace/pull/2001" class="pr-link">PR #2001</a>
+                                </li>
+                                <li>
+                                    <div>
+                                        <span class="pr-type fix">Fix</span> 
+                                        <span class="lang-en">Enhanced installer for Rocky Linux.</span>
+                                        <span class="lang-ko">Rocky Linux 설치 스크립트 호환성 개선.</span>
+                                    </div>
+                                    <a href="https://github.com/namhyung/uftrace/pull/2002" class="pr-link">PR #2002</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="logs" class="section card-square">
+                    <h2>06. System Logs (News)</h2>
+                    <div class="log-container">
+                        <div class="log-item">
+                            <span class="log-date">[RELEASE]</span> 
+                            <a href="#" class="lang-en">Become a contributor of uftrace (v0.18)</a>
+                            <a href="#" class="lang-ko">uftrace 오픈소스 기여자 등재 (v0.18)</a>
+                        </div>
+                        <div class="log-item">
+                            <span class="log-date">[DEPLOY]</span> 
+                            <a href="#" class="lang-en">Released IntelliJ IDEA plugin: 'transparent_class'</a>
+                            <a href="#" class="lang-ko">IntelliJ 플러그인 출시: 'transparent_class'</a>
+                        </div>
+                        <div class="log-item">
+                            <span class="log-date">[INIT]</span> 
+                            <a href="#" class="lang-en">Started new AI project: VectorWave</a>
+                            <a href="#" class="lang-ko">새로운 AI 프로젝트 시작: VectorWave</a>
+                        </div>
+                    </div>
+                </section>
+
+                <footer>
+                    <p>Root access granted. © 2025 Junyeong Kim. Built on Arch Linux.</p>
+                </footer>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function toggleLanguage() {
+            document.body.classList.toggle('korean-mode');
+            const btnText = document.getElementById('lang-text');
+            if (document.body.classList.contains('korean-mode')) {
+                btnText.innerText = "Switch to ENG";
+            } else {
+                btnText.innerText = "Switch to KOR";
+            }
+        }
+    </script>
+</body>
+</html>

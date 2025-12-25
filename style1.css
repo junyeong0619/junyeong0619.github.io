@@ -1,0 +1,122 @@
+:root {
+    --bg-color: #0c0c0c;       /* 딥 블랙 */
+    --text-main: #cccccc;      /* 기본 텍스트 (회색) */
+    --prompt-user: #87ff5f;    /* 프롬프트 사용자 (형광 연두) */
+    --prompt-loc: #5f87ff;     /* 프롬프트 경로 (파랑) */
+    --cmd-text: #ffffff;       /* 명령어 (흰색) */
+    --arch-color: #1793d1;     /* 아치 리눅스 로고 색 */
+    --dir-color: #5f87ff;      /* 디렉토리 색 */
+    --exec-color: #87ff5f;     /* 실행파일 색 */
+    --comment: #585858;        /* 주석 색 */
+    --highlight: #d75f5f;      /* 강조 색 (빨강 계열) */
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    font-family: 'Fira Code', 'Ubuntu Mono', monospace; /* 고정폭 폰트 필수 */
+    margin: 0;
+    padding: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+a { text-decoration: none; color: inherit; }
+a:hover { text-decoration: underline; }
+
+.terminal-window {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* 프롬프트 스타일 (root@archlinux:~#) */
+.command-line {
+    margin-bottom: 10px;
+    color: var(--cmd-text);
+    font-weight: bold;
+}
+.prompt {
+    color: var(--prompt-user);
+    margin-right: 10px;
+}
+
+/* Neofetch 스타일 */
+.neofetch-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    align-items: flex-start;
+}
+.ascii-art {
+    color: var(--arch-color);
+    white-space: pre; /* 공백 유지 */
+    font-weight: bold;
+    line-height: 1.2;
+}
+.system-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.info-label {
+    color: var(--arch-color);
+    font-weight: bold;
+}
+.contact-links {
+    margin-top: 15px;
+}
+.contact-links a {
+    color: var(--prompt-user);
+    margin-right: 20px;
+}
+
+/* 컬러 블록 장식 */
+.color-blocks { margin-top: 10px; }
+.cb { display: inline-block; width: 20px; height: 20px; margin-right: 5px; }
+.c1 { background: #000; } .c2 { background: #f00; } .c3 { background: #0f0; } .c4 { background: #00f; } .c5 { background: #fff; }
+
+/* ls -l 스타일 */
+.ls-output { margin-left: 0; }
+.ls-row { margin-bottom: 5px; display: block; }
+.perms { color: var(--text-main); margin-right: 10px; }
+.user { color: var(--prompt-user); margin-right: 10px; }
+.size { color: var(--text-main); margin-right: 10px; width: 50px; display: inline-block; text-align: right;}
+.date { color: var(--text-main); margin-right: 10px; }
+.file-name { font-weight: bold; }
+.dir { color: var(--dir-color); } /* 디렉토리는 파란색 */
+.exec { color: var(--exec-color); } /* 실행파일은 녹색 */
+.comment { color: var(--comment); margin-left: 20px; font-style: italic; }
+
+/* Log 스타일 */
+.log-output div { margin-bottom: 5px; }
+.log-time { color: var(--dir-color); }
+.highlight { color: var(--highlight); font-weight: bold; }
+
+/* Git Graph 스타일 */
+.git-row { color: var(--text-main); }
+.graph { color: var(--highlight); margin-right: 10px; }
+.hash { color: var(--prompt-user); margin-right: 10px; }
+.branch { color: var(--dir-color); font-weight: bold; }
+
+/* 깜빡이는 커서 효과 */
+.cursor {
+    display: inline-block;
+    width: 10px;
+    height: 1.2em;
+    background-color: var(--text-main);
+    animation: blink 1s step-end infinite;
+    vertical-align: middle;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+/* 모바일 대응 */
+@media (max-width: 600px) {
+    .neofetch-container { flex-direction: column; gap: 20px; }
+    .ascii-art { font-size: 0.8em; }
+    .ls-row { font-size: 0.9em; }
+    .comment { display: block; margin-left: 0; font-size: 0.8em; }
+}

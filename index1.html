@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>root@archlinux:~</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;700&family=Ubuntu+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <div class="terminal-window">
+        <div class="command-line">
+            <span class="prompt">root@archlinux:~#</span> ./neofetch --profile junyeong
+        </div>
+        
+        <div class="neofetch-container">
+            <div class="ascii-art">
+                   /\
+                  /  \
+                 /    \
+                /      \
+               /   ,,   \
+              /   |  |   \
+             /_-''    ''-_\
+            
+            </div>
+            <div class="system-info">
+                <div><span class="info-label">User</span>: Kim Junyeong (김준영)</div>
+                <div><span class="info-label">Host</span>: Jeonju Univ. (Prof. Park's Lab)</div>
+                <div><span class="info-label">OS</span>: Arch Linux x86_64</div>
+                <div><span class="info-label">Role</span>: Systems Engineer / Researcher</div>
+                <div><span class="info-label">Kernel</span>: Systems Programming (C/Rust/Linux)</div>
+                <div><span class="info-label">Uptime</span>: Since 2024 (Undergraduate 2nd)</div>
+                <div><span class="info-label">Packages</span>: VectorWave, uftrace, stumpless</div>
+                <div class="color-blocks">
+                    <span class="cb c1"></span><span class="cb c2"></span><span class="cb c3"></span><span class="cb c4"></span><span class="cb c5"></span>
+                </div>
+                <div class="contact-links">
+                    <a href="https://github.com/junyeong0619" target="_blank">>> GitHub</a>
+                    <a href="mailto:junyeonggim5@gmail.com">>> Email</a>
+                </div>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="command-line">
+            <span class="prompt">root@archlinux:~#</span> cat about_me.txt
+        </div>
+        <div class="output-text">
+            <p>
+                Versatile developer proficient in <span class="highlight">C/C++</span>, <span class="highlight">Rust</span>, and <span class="highlight">Python</span>. 
+                I specialize in low-level system optimization and designing robust architectures.
+                Currently leading <strong>VectorWave</strong>, creating a bridge between runtime execution and AI-driven analysis.
+            </p>
+        </div>
+
+        <br>
+
+        <div class="command-line">
+            <span class="prompt">root@archlinux:~#</span> ls -l ./projects/ --sort=date
+        </div>
+        <div class="ls-output">
+            <div class="ls-header">total 3</div>
+            
+            <div class="ls-row">
+                <span class="perms">drwxr-xr-x</span> <span class="user">junyeong</span> <span class="size">4096</span> <span class="date">Dec 25</span> 
+                <a href="https://github.com/republicofgamja/vtm" class="file-name dir">VectorWave/</a>
+                <span class="comment"># AI-driven Self-Healing & Tracing Framework</span>
+            </div>
+            
+            <div class="ls-row">
+                <span class="perms">-rwxr-xr-x</span> <span class="user">junyeong</span> <span class="size">2048</span> <span class="date">Dec 03</span> 
+                <a href="#" class="file-name exec">VectorSurfer.py*</a>
+                <span class="comment"># Visual Dashboard & Analytics</span>
+            </div>
+
+            <div class="ls-row">
+                <span class="perms">-rwxr-xr-x</span> <span class="user">junyeong</span> <span class="size">1024</span> <span class="date">Dec 07</span> 
+                <a href="#" class="file-name exec">vector_check.rs*</a>
+                <span class="comment"># CLI Tool for Regression Testing</span>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="command-line">
+            <span class="prompt">root@archlinux:~#</span> tail -f /var/log/syslog | grep "ACTIVITY"
+        </div>
+        <div class="log-output">
+            <div><span class="log-time">[Dec 25 11:00]</span> INFO: Started new project <span class="highlight">VectorWave</span> (Auto-DB Connect)</div>
+            <div><span class="log-time">[Dec 12 09:30]</span> INFO: Open Source Contribution <span class="highlight">uftrace</span> (PR #1999 Merged)</div>
+            <div><span class="log-time">[Nov 30 14:20]</span> INFO: Deployed IntelliJ Plugin <span class="highlight">transparent_class</span></div>
+        </div>
+
+        <br>
+
+        <div class="command-line">
+            <span class="prompt">root@archlinux:~#</span> git log --oneline --graph --decorate
+        </div>
+        <div class="git-output">
+            <div class="git-row">
+                <span class="graph">*</span> <span class="hash">a1b2c3d</span> <span class="branch">(HEAD -> uftrace)</span> <a href="https://github.com/namhyung/uftrace/pull/1999">Feat: Add graph fields to cmds/tui</a>
+            </div>
+            <div class="git-row">
+                <span class="graph">*</span> <span class="hash">f4e5d6c</span> <span class="branch">(stumpless)</span> <a href="https://github.com/goatshriek/stumpless/pull/501">Feat: struct to_string function</a>
+            </div>
+            <div class="git-row">
+                <span class="graph">*</span> <span class="hash">9z8y7x6</span> <span class="branch">(docs)</span> <a href="https://github.com/goatshriek/stumpless/pull/502">Docs: Korean translation</a>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="command-line">
+            <span class="prompt">root@archlinux:~#</span> <span class="cursor">_</span>
+        </div>
+    </div>
+</body>
+</html>
